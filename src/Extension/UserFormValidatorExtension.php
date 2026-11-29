@@ -2,10 +2,10 @@
 
 namespace Sunnysideup\UserformsBlockSpamWithKeywords\Extension;
 
-use SilverStripe\UserForms\Form\UserFormsRequiredFields;
+use SilverStripe\UserForms\Form\UserFormsRequiredFieldsValidator;
 use Sunnysideup\UserformsBlockSpamWithKeywords\Model\SpamTextToBlock;
 
-class UserFormValidatorExtension extends UserFormsRequiredFields
+class UserFormValidatorExtension extends UserFormsRequiredFieldsValidator
 {
     public function php($data)
     {
