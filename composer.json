@@ -12,7 +12,9 @@
     ],
     "license": "BSD-3-Clause",
     "require": {
-        "silverstripe/userforms": "^7.0"
+        "php": "^8.3",
+        "silverstripe/framework": "^6",
+        "silverstripe/userforms": "^7"
     },
     "require-dev": {
     },
