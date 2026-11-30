@@ -5,11 +5,11 @@ Name: userforms-block-spam-with-keywords
 
 SilverStripe\Core\Injector\Injector:
   SilverStripe\UserForms\Form\UserFormsRequiredFields:
-    class: Sunnysideup\UserFormsBlockSpamWithKeywords\Extension\UserFormValidatorExtension
+    class: Sunnysideup\UserformsBlockSpamWithKeywords\Extension\UserFormValidatorExtension
 
 SilverStripe\UserForms\Model\UserDefinedForm:
   extensions:
-    - Sunnysideup\UserFormsBlockSpamWithKeywords\Extension\UserFormExtension
+    - Sunnysideup\UserformsBlockSpamWithKeywords\Extension\UserFormExtension
 
 ---
 Name: userforms-block-spam-with-keywords-elemental
@@ -19,4 +19,4 @@ Only:
 
 DNADesign\ElementalUserForms\Model\ElementForm:
   extensions:
-    - Sunnysideup\UserFormsBlockSpamWithKeywords\Extension\UserFormExtension
+    - Sunnysideup\UserformsBlockSpamWithKeywords\Extension\UserFormExtension
