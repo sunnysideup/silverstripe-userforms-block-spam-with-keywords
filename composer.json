@@ -1,35 +1,32 @@
 {
-    "name": "sunnysideup/userforms-block-spam-with-keywords",
-    "description": "Checks for keywords (e.g. eric@spam.com.nz) and block submissions of the strings are present",
-    "type": "silverstripe-vendormodule",
-    "keywords": [
-        "Userforms",
-        "user defined forms",
-        "spam",
-        "keywords",
-        "eric the spammer",
-        "validation"
-    ],
-    "license": "BSD-3-Clause",
-    "require": {
-        "php": "^8.3",
-        "silverstripe/framework": "^6",
-        "silverstripe/userforms": "^7"
-    },
-    "require-dev": {
-    },
-    "autoload": {
-        "psr-4": {
-            "Sunnysideup\\UserformsBlockSpamWithKeywords\\": "src/"
-        }
-    },
-    "minimum-stability": "dev",
-    "prefer-stable": true,
-    "authors": [
-        {
-            "name": "Nicolaas Thiemen Francken",
-            "email": "modules@sunnysideup.co.nz",
-            "role": "lead developer"
-        }
-    ]
+  "name": "sunnysideup/userforms-block-spam-with-keywords",
+  "description": "Checks for keywords (e.g. eric@spam.com.nz) and block submissions of the strings are present",
+  "type": "silverstripe-vendormodule",
+  "keywords": [
+    "Userforms",
+    "user defined forms",
+    "spam",
+    "keywords",
+    "eric the spammer",
+    "validation"
+  ],
+  "license": "BSD-3-Clause",
+  "require": {
+    "silverstripe/framework": "^6.3.10",
+    "silverstripe/userforms": "^7"
+  },
+  "autoload": {
+    "psr-4": {
+      "Sunnysideup\\UserformsBlockSpamWithKeywords\\": "src/"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "authors": [
+    {
+      "name": "Nicolaas Thiemen Francken",
+      "email": "modules@sunnysideup.co.nz",
+      "role": "lead developer"
+    }
+  ]
 }
